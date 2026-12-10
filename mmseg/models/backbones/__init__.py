@@ -33,6 +33,8 @@ from .mit_cloud import MixVisionTransformer_clouddevice
 from .mit_lora import MixVisionTransformer_LoRA
 from .mit_losa import MixVisionTransformer_LoSA
 from .intern_image import InternImage
+from .dinov3 import DinoV3VisionTransformer
+from .reins_dinov3 import ReinsDinoV3VisionTransformer
 
 
 
@@ -45,5 +47,6 @@ __all__ = [
     'MixVisionTransformer_vpt', 'MixVisionTransformer_clouddevice', 'MixVisionTransformer_LoRA', 'MixVisionTransformer_LoSA',
     'BiSeNetV1', 'BiSeNetV2', 'ICNet', 'TIMMBackbone', 'ERFNet', 'PCPVT',
     'SVT', 'STDCNet', 'STDCContextPathNet', 'BEiT', 'MAE', 'PIDNet', 'MSCAN',
-    'DDRNet', 'VPD', 'set_requires_grad', 'InternImage'
+    'DDRNet', 'VPD', 'set_requires_grad', 'InternImage','DinoV3VisionTransformer',
+    'ReinsDinoV3VisionTransformer'
 ]
