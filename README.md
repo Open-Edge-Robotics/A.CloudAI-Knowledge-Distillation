@@ -50,8 +50,10 @@ Cloud Computer = demo-raeyo@172.27.183.243:/home/demo-raeyo/Workspace/cloud-edge
 ```
 # Cloud Computer Terminal 1
 python ttd/host_cloud_manager.py 
+```
 ---
 Device computer = ailab-jayul@172.27.183.244:/home/ailab-jayul/workspace/cloud-edge-collborative-adaptation
+
 ```
 # Device Computer Terminal 1
 sh jetson_ttd_fft.sh # Baseline
